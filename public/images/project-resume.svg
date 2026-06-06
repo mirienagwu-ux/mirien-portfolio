@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="TrueCare Connect logo">
+  <defs>
+    <linearGradient id="tcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f3ec"/>
+      <stop offset="1" stop-color="#eef2ec"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fc0f4"/>
+      <stop offset="1" stop-color="#12a3e6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#tcBg)"/>
+
+  <!-- connecting-dots motif -->
+  <g fill="#16ace8" opacity="0.16">
+    <circle cx="705" cy="95" r="7"/><circle cx="742" cy="126" r="5"/><circle cx="690" cy="420" r="6"/>
+  </g>
+
+  <!-- ===== TC emblem (my vector take on the brand mark) ===== -->
+  <g>
+    <!-- soft shadow -->
+    <ellipse cx="232" cy="372" rx="92" ry="15" fill="#0a4c8a" opacity="0.10"/>
+
+    <!-- big navy C, opening right -->
+    <path d="M286 200 A78 78 0 1 0 286 312" fill="none" stroke="#0a4c8a" stroke-width="40" stroke-linecap="round"/>
+
+    <!-- the T: crossbar + stem (navy) -->
+    <rect x="168" y="150" width="132" height="30" rx="8" fill="#0a4c8a"/>
+    <rect x="219" y="150" width="30" height="120" rx="8" fill="#0a4c8a"/>
+
+    <!-- sky-blue swoosh / wing sweeping off the T -->
+    <path d="M250 156 C300 132 352 140 372 158 C342 182 300 188 250 184 Z" fill="url(#sky)"/>
+  </g>
+
+  <!-- ===== wordmark ===== -->
+  <text x="402" y="222" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#0a4c8a" letter-spacing="1">TrueCare</text>
+  <text x="398" y="300" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="800" letter-spacing="-1"><tspan fill="#16ace8">C</tspan><tspan fill="#0a4c8a">onnect</tspan></text>
+  <text x="402" y="344" font-family="Arial, sans-serif" font-size="16" fill="#56514a" letter-spacing="4">RESUME TAILORING APP</text>
+</svg>

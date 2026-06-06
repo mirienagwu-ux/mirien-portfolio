@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="MyCart hospital records system logo">
+  <defs>
+    <linearGradient id="mcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f3ec"/>
+      <stop offset="1" stop-color="#eef2ec"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#mcBg)"/>
+
+  <!-- faint heartbeat line -->
+  <path d="M40 250 H250 l22 -42 l28 88 l24 -46 H560 l22 -38 l26 74 l20 -36 H760"
+        fill="none" stroke="#2f5d50" stroke-width="3" opacity="0.12"/>
+
+  <!-- shadow -->
+  <ellipse cx="408" cy="382" rx="120" ry="16" fill="#244840" opacity="0.12"/>
+
+  <!-- record card being carried (drawn first, so basket overlaps its base) -->
+  <g transform="rotate(8 430 226)">
+    <rect x="388" y="176" width="84" height="98" rx="9" fill="#fffdf8" stroke="#2f5d50" stroke-width="3"/>
+    <!-- medical cross -->
+    <rect x="425" y="194" width="10" height="26" rx="2" fill="#2f5d50"/>
+    <rect x="417" y="202" width="26" height="10" rx="2" fill="#2f5d50"/>
+    <!-- little heart -->
+    <path d="M430 252 C421 243 412 239 412 230 C412 223 418 221 423 224 C426 226 430 230 430 230 C430 230 434 226 437 224 C442 221 448 223 448 230 C448 239 439 243 430 252 Z" fill="#c2613f"/>
+  </g>
+
+  <!-- cart handle -->
+  <path d="M324 252 Q288 252 288 212 L288 198" fill="none" stroke="#244840" stroke-width="11" stroke-linecap="round"/>
+  <path d="M270 198 H304" fill="none" stroke="#244840" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- basket rim -->
+  <rect x="316" y="240" width="172" height="17" rx="8" fill="#244840"/>
+
+  <!-- basket body -->
+  <path d="M328 257 L476 257 L458 326 Q456 334 448 334 L356 334 Q348 334 346 326 Z"
+        fill="#2f5d50"/>
+  <!-- basket slats -->
+  <g stroke="#6fa292" stroke-width="4" opacity="0.5" stroke-linecap="round">
+    <line x1="362" y1="270" x2="358" y2="322"/>
+    <line x1="442" y1="270" x2="446" y2="322"/>
+  </g>
+
+  <!-- cheeks -->
+  <circle cx="360" cy="298" r="11" fill="#e8896a" opacity="0.55"/>
+  <circle cx="448" cy="298" r="11" fill="#e8896a" opacity="0.55"/>
+
+  <!-- eyes -->
+  <ellipse cx="384" cy="288" rx="10" ry="13" fill="#fffdf8"/>
+  <ellipse cx="424" cy="288" rx="10" ry="13" fill="#fffdf8"/>
+  <circle cx="386" cy="291" r="5" fill="#1a1815"/>
+  <circle cx="426" cy="291" r="5" fill="#1a1815"/>
+  <circle cx="388" cy="288" r="1.6" fill="#fffdf8"/>
+  <circle cx="428" cy="288" r="1.6" fill="#fffdf8"/>
+
+  <!-- smile -->
+  <path d="M382 306 Q404 320 426 306" fill="none" stroke="#fffdf8" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- wheels -->
+  <g>
+    <circle cx="374" cy="352" r="21" fill="#2b2b2b"/>
+    <circle cx="374" cy="352" r="8" fill="#6fa292"/>
+    <circle cx="448" cy="352" r="21" fill="#2b2b2b"/>
+    <circle cx="448" cy="352" r="8" fill="#6fa292"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="400" y="430" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#1a1815">MyCart</text>
+  <text x="400" y="461" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#56514a" letter-spacing="3">HOSPITAL RECORDS SYSTEM</text>
+</svg>
