@@ -13,7 +13,7 @@ function Home() {
             Hi, I'm Mirien — I build <em>thoughtful</em> software.
           </h1>
           <p className="lead reveal">
-            A second-year AI &amp; Software Engineering student focused on web
+            A third-year AI &amp; Software Engineering student focused on web
             development, cloud, and data. I turn ideas into clean, reliable
             applications.
           </p>
